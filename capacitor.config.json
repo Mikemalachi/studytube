@@ -3,7 +3,7 @@
   "appName": "StudyTube",
   "webDir": "www",
   "server": { "androidScheme": "https" },
-  "android": { "backgroundColor": "#060B1A" },
+  "android": { "backgroundColor": "#101017" },
   "plugins": {
     "CapacitorHttp": { "enabled": true }
   }

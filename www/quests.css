@@ -1,0 +1,292 @@
+@font-face{font-family:"Pixelify Sans";font-weight:700;font-display:swap;src:url("fonts/pixelify-sans.woff2") format("woff2")}
+.sr-only{position:absolute!important;overflow:hidden;clip-path:inset(50%);height:1px;width:1px;white-space:nowrap}
+.story-setting{margin-top:13px;padding:10px 0 0!important;border-top:1px solid var(--glass-border)!important}
+#storyBack{color:#ffd177;background:#f6b95d16}
+.course-tools,.course-footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;grid-column:1/-1}
+.course-tools button,.course-footer button{padding:10px 7px;min-height:42px;font-size:14px;gap:6px}
+.course-footer{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:17px}
+#libraryContent .course-card{display:block;text-align:left;overflow-wrap:anywhere;min-width:0}
+#libraryContent .course-card .vprog{display:block;margin:13px 0 9px}
+.course-card .row-between .badge{flex:none}
+.course-card small,.isles-call small{display:block;color:var(--text-2);font-size:12px;font-weight:480}
+.course-card strong{font-size:16px}
+.course-card .ico{width:15px;height:15px;vertical-align:middle;color:var(--text-3)}
+.course-index{margin-top:10px}
+.course-index .text-link,#recheckPlaylist{min-height:39px}
+#courseBody .set-row{margin-top:5px;font-size:13px}
+#courseVids .course-row{gap:4px;min-height:50px;padding:2px 0}
+.course-open{flex:1;text-align:left;justify-content:flex-start;min-width:0;font-size:14px;gap:10px;padding:10px 0;line-height:1.42}
+.course-open>.ico{width:18px;color:var(--text-3)}
+.course-open .cr-n{font-size:12px;background:var(--glass);border-radius:9px;display:grid;place-items:center;height:28px}
+.course-open .cr-n .ico{width:16px}
+.cleared .cr-n{color:#72e0b3}
+.row-edit{display:flex}
+.row-edit .icon-btn{min-width:34px;width:34px;height:40px}
+.row-edit .ico{width:17px}
+.row-edit .icon-btn:last-child{color:#ff9a9e}
+#coursePicker:has(input){max-height:33dvh;overflow:auto;overscroll-behavior:contain}
+.isles-call{display:flex;grid-column:1/-1;border:1px solid #8b649649;background:linear-gradient(115deg,#422959,#2e2651 50%,#224460);border-radius:15px;
+  width:100%;justify-content:flex-start;padding:13px 15px;text-align:left;gap:12px;font-size:16px;min-width:0;color:#fff}
+.isles-call>span{flex:1}
+.isles-call>.ico:first-child{color:#ffdf87;background:#ffd98319;padding:8px;border-radius:10px;width:38px;height:38px}
+.isles-call small{margin-top:2px;color:#e1d5f2}
+#courseBody .isles-call{margin-top:12px}
+#sheetCourse .sheet,#sheetPlaylist .sheet{max-width:620px}
+#sheetPlaylist h3{margin-bottom:6px}
+#sheetPlaylist label{font-weight:620}
+#sheetPlaylist p.hint,#sheetCourse p.hint{font-size:13px;line-height:1.5;color:var(--text-2);overflow-wrap:anywhere;margin:5px 0 12px}
+#sheetPlaylist textarea{resize:vertical;min-height:68px;width:100%;margin-top:8px;padding:12px;border-radius:12px;line-height:1.35}
+#playlistOptions{font-size:13px;color:var(--text-2);margin:10px 0 4px}
+#playlistSaved{margin:20px 0 8px}
+#playlistSaved .eyebrow{margin:0 0 8px 1px}
+.saved-playlist{display:flex;align-items:center;gap:12px;background:var(--glass);width:100%;text-align:left;border:1px solid var(--glass-border);border-radius:15px;padding:13px;margin:6px 0;color:var(--text-1)}
+.saved-playlist:hover{background:var(--glass-strong)}
+.saved-playlist span:nth-child(2){min-width:0;flex:1}
+.saved-playlist .tile-icon{flex:none}
+.saved-playlist>.ico{width:17px;color:var(--text-3);flex:none}
+.saved-playlist b{display:block;font-size:14px;font-weight:650;line-height:1.36;white-space:normal;overflow-wrap:anywhere}
+.saved-playlist small{display:block;color:var(--text-2);font-weight:480;font-size:12px;margin-top:4px}
+#sheetPlaylist .playlist-privacy{font-size:11.5px;line-height:1.45;color:var(--text-3);margin:2px 0 0}
+#playlistNote:empty{display:none}
+#playlistWarning{margin:0}
+#playlistTryKey{white-space:normal;text-align:left;min-height:34px}
+#playlistForm #playlistFetch{min-height:46px}
+#playlistFetch:disabled{opacity:.65}
+#playlistStatus.issue{overflow-wrap:anywhere}
+#playlistOptions summary{padding:7px 0;cursor:pointer;color:var(--ink-accent);font-weight:600}
+#playlistForm .btn{margin:4px 0 0}
+#playlistStatus:not(:empty){margin-top:15px;color:#76e3ca;line-height:1.5;font-size:14px}
+#playlistStatus.issue{color:#ffc196}
+#playlistPreview{margin-top:12px}
+#playlistPartial{color:#ffdfac;background:#eeaa4214;border:1px solid #eeaa4224;font-size:13px;padding:12px;border-radius:12px;margin-bottom:12px;line-height:1.5}
+#playlistPartial label,#playlistRows label{display:flex;align-items:center;gap:10px;cursor:pointer}
+#playlistPartial label{padding-top:10px}
+#playlistRows{max-height:min(30vh,270px);overflow-y:auto;overscroll-behavior:contain;padding:0 10px;background:var(--bg-deep);border-radius:12px;scrollbar-width:thin}
+#playlistRows label{line-height:1.4;padding:11px 3px;font-size:14px;font-weight:500;overflow-wrap:anywhere;border-bottom:1px solid var(--glass-border)}
+#playlistRows label:has(input:not(:checked)) span{opacity:.6}
+#playlistRows label:last-child{border:0}
+#playlistRows b,#playlistRows small{color:var(--text-3);font-weight:500;font-size:12px;display:block}
+#playlistRows input,#playlistPartial input{appearance:auto;flex:none;width:18px;height:18px;margin:0;accent-color:var(--cyan)}
+#playlistAll{min-height:42px}
+#playlistPreview .row-between{margin-top:6px;font-size:14px}
+#playlistStoryLabel{padding:12px 0}
+#playlistCommit{margin-top:8px}
+#playlistCommit:disabled,.row-edit .icon-btn:disabled{opacity:.4}
+@media(max-width:390px){
+  .course-tools button,.course-footer button{font-size:13px;padding-inline:4px}
+  #sheetCourse .sheet,#sheetPlaylist .sheet{padding-inline:15px}
+  .course-tools button .ico{width:15px}
+}
+/* Lantern Isles */
+.isles-door canvas,#sheetStory canvas{image-rendering:pixelated;display:block}
+.isles-door{position:relative;isolation:isolate;display:flex;width:100%;height:108px;padding:0 19px;justify-content:space-between;text-align:left;overflow:hidden;
+  background:#251d48;border-radius:17px;margin:-11px 0 28px;color:#fff;box-shadow:inset 0 0 0 1px #ffffff1c}
+.isles-door canvas{position:absolute;z-index:-2;right:0;height:100%;width:auto;max-width:none}
+.isles-door:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#261d45 0%,#241b41e6 31%,transparent 71%),
+  linear-gradient(90deg,#251d48 calc(100% - 310px),transparent calc(100% - 193px));border-radius:inherit;border:1px solid #ede7ff19}
+.isles-door small,.quest-tag{font:760 11px/1.2 "DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#ffd373}
+.isles-door strong,.isles-top strong,#storyRoot h2{font-family:"Pixelify Sans",monospace;font-weight:700;letter-spacing:-.035em}
+.isles-door strong{font-size:29px;display:block;text-shadow:1px 2px #321f48;line-height:1.15;margin:2px 0 4px}
+#storyStatus{display:block;font-size:13px;font-weight:500;color:#e4d8fb}
+.door-arrow{border-radius:11px;background:#131531aa;backdrop-filter:blur(6px);width:35px;height:35px;display:grid;place-items:center;border:1px solid #ffffff4a}
+#sheetStory{background:#080719db;z-index:86;--night:#151529;--gold:#ffce6e;--mist:#c3bfd9;--aqua:#78efd0;--rim:#ffffff1f}
+#sheetStory .sheet{width:min(100%,580px);max-width:none;background:var(--night);border-color:#524c71;overflow:auto;color:#fff9ee;
+  padding:0 0 var(--safe-bottom);max-height:97dvh;scrollbar-width:thin;box-shadow:0 32px 200px #10082a}
+#sheetStory .sheet-close{z-index:3;color:#f4eaff;background:#ffffff0b;top:12px;right:14px;height:36px;width:36px;border:1px solid var(--rim)}
+.isles-top{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 60px 10px 18px;background:#1c1a32}
+.isles-top strong{font-size:24px;line-height:1;color:#ffe39a;white-space:nowrap}
+.isles-switch{display:flex;align-items:center;justify-content:flex-end;position:relative;min-width:0}
+.isles-switch select{width:100%;max-width:195px;min-width:0;text-overflow:ellipsis;appearance:none;cursor:pointer;font-size:13px;border-radius:10px;line-height:1.3;
+  font-weight:650;height:36px;border:1px solid var(--rim);color:#f4ecff;background:#2d2947;padding:0 26px 0 33px}
+.isles-switch>.ico{position:absolute;top:9px;left:10px;width:16px;height:17px;color:#ccafff;pointer-events:none}
+.isles-switch>.ico:last-child{left:auto;right:6px;color:#ddd7ef}
+#storyRoot h2{font-size:29px;margin:4px 0;line-height:1.13}
+#storyRoot button{transition:filter .14s, transform .14s}
+#storyRoot button:active:not(:disabled){filter:brightness(1.12);transform:translateY(2px)}
+#storyRoot button:focus-visible,#storyRoot select:focus-visible{outline:2px solid #fff4bf}
+.atlas,.arena,.quest-scene,.battle-desk{min-width:0}
+.atlas-sky{position:relative;isolation:isolate}
+.atlas-sky canvas,.arena canvas{width:100%;height:auto}
+#storyRoot .isle-dot{position:absolute;padding:0;display:grid;place-items:center;width:44px;height:44px;translate:-50% -50%;background:none;border:0}
+.isle-dot span{display:grid;place-items:center;color:#fffae4;background:#251f43e5;border:2px solid #e4dbffad;box-shadow:0 2px 0 1px #1a173d8c;
+  height:24px;width:24px;border-radius:100%;font:700 15px/1 "Pixelify Sans",monospace}
+.isle-dot .ico{width:12px;height:12px;stroke-width:2.4}
+.isle-dot.lit span{background:#0c584d;color:#b8ffbf;border-color:#92ffc8}
+.isle-dot.live span{background:#ffd370;color:#4b2c2f;border-color:#fff4b0;box-shadow:0 0 0 2px #4c243d,0 0 15px #ffcb36}
+.isle-dot[aria-pressed=true] span{outline:2px dashed #fff8bf;outline-offset:4px}
+.story-stats,.quest-turn{padding:11px 17px;display:flex;align-items:center;gap:18px;border-bottom:1px solid var(--rim);background:#201f39;
+  font-size:13px;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.25;color:#f4f0ff}
+.story-stats span,.quest-turn span{display:flex;align-items:center;gap:6px}
+.story-stats span:first-child{color:var(--gold)}
+.story-stats span:last-child,.quest-turn span{margin-left:auto;color:var(--aqua)}
+.story-stats .ico{width:16px;height:17px}
+.quest-scene,.chronicle,.battle-desk{padding:19px 20px 10px}
+.quest-scene p,.chronicle p,.battle-desk p{font-size:15px;line-height:1.5;color:#e2dff4;margin:8px 0 16px;overflow-wrap:anywhere}
+.quest-main,.quest-choice{width:100%;gap:9px;min-height:48px;line-height:1.3;padding:10px;background:var(--gold);font-size:16px;font-weight:750;border-radius:12px;
+  border:1px solid #ffeba7;box-shadow:0 3px #b5633b;color:#322034}
+.quest-main:hover{filter:brightness(1.07)}
+.quest-choice{border:1px solid var(--rim);color:white;background:#25243e;box-shadow:none;margin:13px 0;text-align:left;font-size:15px}
+.quest-choice span{min-width:0;flex:1;overflow-wrap:anywhere}
+.quest-text{color:#d8caf8;min-height:42px;padding:6px 3px;font-size:14px;line-height:1.4;gap:7px;font-weight:640}
+.quest-text .ico{width:17px}
+.quest-options,.duel-foot{display:flex;justify-content:space-between;gap:10px;margin-top:10px}
+.quest-requirement{display:flex;align-items:center;gap:12px;color:var(--aqua);margin:0 0 18px;font-size:13px;font-weight:650}
+.quest-requirement>div{flex:1}
+.quest-requirement>div>div,.isles-health>div{width:100%;height:6px;background:#09091bee;border-radius:5px;overflow:hidden;margin:6px 0 0}
+.quest-requirement i,.isles-health i{display:block;height:100%;background:var(--aqua)}
+.chronicle{margin:auto;max-width:620px;padding-bottom:24px}
+.chronicle article{border-block-start:1px solid var(--rim);padding:14px 0}
+.chronicle h4{display:flex;align-items:center;gap:10px;font-size:17px;margin:7px 0}
+.chronicle h4 .ico{color:var(--aqua)}
+.chronicle .story-stats{border-radius:11px;margin-top:6px}
+.memory-card{padding:25px 18px;border-radius:15px;border:1px solid var(--rim);background:#2a2745;margin:16px 0 21px;line-height:1.55;overflow-wrap:anywhere;white-space:pre-wrap}
+.chronicle>.quest-text{width:100%;margin-top:14px}
+.duel-hp{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:14px 18px;background:linear-gradient(#19162e,#2c254b)}
+.isles-health strong{font-size:15px;font-weight:700}
+.isles-health small{font-size:12px;font-variant-numeric:tabular-nums;color:var(--mist)}
+.isles-health.evil{text-align:right}
+.isles-health.evil i{background:#ff7a86;margin-left:auto}
+.isles-health>div{height:9px;border-radius:3px}
+.quest-turn i{width:10px;height:10px;border-radius:2px;transform:rotate(45deg);background:#151328;border:1px solid #e5d5ba5c;margin-left:2px}
+.quest-turn i.lit{background:var(--gold);border:1px solid #fff3bb;box-shadow:0 0 9px #ffd070ae}
+.intent{color:#c6bdff;display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.intent.heavy{color:#ff9d81}
+.battle-desk p{margin:6px 0 12px;min-height:42px;font-size:14px}
+.rpg-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rpg-controls button{display:flex;align-items:center;justify-content:flex-start;min-height:70px;border-radius:13px;gap:10px;padding:10px;
+  background:#30274b;color:#ddc5ff;text-align:left;line-height:1.25;font-size:17px;border:1px solid #7759a4;border-bottom-width:3px}
+.rpg-controls .sword{background:#493547;color:#ffdb93;border-color:#bb784c}
+.rpg-controls .guard{background:#1d3846;color:#72f5e2;border-color:#3a8d99}
+.rpg-controls .flare{background:#512239;color:#ffab8d;border-color:#be4e59}
+.rpg-controls button:disabled{background:#211f34;color:#a8a2bc;border-color:#39324c;cursor:default}
+.rpg-controls small{display:block;font-size:12px;color:#e1dfee;font-weight:500;margin-top:4px}
+.rpg-controls button:disabled small{color:#b5afc9}
+@media(min-width:850px) and (min-height:460px){
+  #sheetStory .sheet{width:min(94vw,1000px);max-height:94dvh;border-radius:22px}
+  .story-grid,.fight-grid{display:grid;grid-template-columns:1.43fr 1fr;align-items:center}
+  .atlas,.arena{border-right:1px solid var(--rim)}
+  .arena{align-self:stretch;background:#201f39;display:flex;flex-direction:column}
+  .duel-hp{flex:1;align-items:center}
+  .battle-desk,.quest-scene{padding:23px 25px}
+  .quest-scene p{font-size:16px;margin:14px 0 24px}
+  .story-stats,.quest-turn{padding:15px 22px}
+  #storyRoot h2{font-size:34px}
+  .isle-dot span{height:29px;width:29px;font-size:17px}
+  .isle-dot .ico{width:16px;height:16px}
+  .isles-door{height:120px;padding-left:26px}
+  .isles-door canvas{right:3%;height:153%;top:-46%}
+  .isles-door:before{background:linear-gradient(90deg,#261e47 0%,#473166 calc(97% - 612px),#302850d1 calc(97% - 488px),transparent calc(97% - 300px),transparent 86%,#281c48 97%)}
+}
+@media(max-width:599px){
+  #sheetStory .sheet{max-height:calc(100dvh - var(--safe-top));border-radius:18px 18px 0 0}
+  .isles-top{padding-left:14px;gap:8px}
+  .isles-top strong{font-size:21px}
+  .quest-scene,.battle-desk{padding:16px 16px 6px}
+  .isles-door{height:98px;padding:0 15px}
+  .isles-door strong{font-size:24px}
+  .isles-door canvas{right:-25px}
+  #storyStatus{font-size:12px}
+}
+@media(max-width:410px){
+  .isles-switch>.ico:first-child{display:none}
+  .isles-switch select{padding-left:9px;font-size:12px}
+  .rpg-controls button{font-size:16px;gap:6px;padding:9px 6px}
+  .rpg-controls button .ico{width:18px}
+  .rpg-controls small{font-size:11px}
+  .quest-text{font-size:13px}
+  .isles-door canvas{right:-44px}
+  .quest-scene p{font-size:14px}
+}
+@media(max-width:359px){
+  .isles-top strong{font-size:18px}
+  .isles-top{padding-right:52px;padding-left:10px}
+  #sheetStory .sheet-close{right:8px}
+  .rpg-controls button .ico,.door-arrow{display:none}
+  .isles-door canvas{right:-65px}
+  .story-stats{gap:11px}
+  .quest-scene .quest-text{font-size:12px}
+}
+
+#playlistRows b{white-space:nowrap;flex:none;min-width:1.6em}
+#playlistRows label span{min-width:0}
+#playlistNameLabel{display:block}
+#playlistKey{display:block;width:100%;border-radius:12px;border:1px solid var(--glass-border);background:var(--bg-deep);padding:12px}
+.playlist-feedback{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#playlistForm[hidden]+.playlist-feedback #playlistStatus{margin-top:0}
+#playlistChange{font-size:13px;min-height:37px;flex:none}
+#playlistName{padding-inline:10px;font-size:16px;font-weight:500;width:100%;text-overflow:ellipsis}
+#playlistCommit{min-height:45px}
+#playlistPreview .set-row{border:none}
+#storyHome{overflow:clip}
+@media(min-width:600px) and (max-width:849px){#sheetStory .sheet{max-width:min(540px,93vw)}}
+@media(max-height:520px) and (min-width:630px){
+  #sheetStory .sheet{width:98vw;max-height:98dvh}
+  .story-grid,.fight-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+  .quest-scene,.battle-desk{padding:12px 15px 6px}
+  .quest-scene p,.battle-desk p{font-size:13px;margin:5px 0 8px}
+  .quest-options,.duel-foot{margin-top:4px}
+  .rpg-controls button{min-height:55px;font-size:15px}
+  .rpg-controls button .ico{display:none}
+  #storyRoot h2{font-size:24px}
+}
+
+#fromList{margin-top:8px}
+@media(min-width:850px) and (min-height:460px){
+ .isles-door:before{background:linear-gradient(90deg,#261e47 0%,#473166 calc(97% - 520px),#302850d1 calc(97% - 411px),transparent calc(97% - 251px),transparent 86%,#281c48 97%)}
+}
+
+/* Optional course intermissions. Keep controls out of the player's note area. */
+.flow-setting{display:flex;align-items:center;flex-wrap:wrap;gap:7px 12px;justify-content:space-between;
+  color:var(--text-2);font-size:14px;padding:0 0 14px;line-height:1.35}
+.flow-setting select{flex:1;max-width:100%;min-width:min(235px,100%);background:var(--glass);
+  font-size:14px;min-height:42px;color:var(--text-1);border:1px solid var(--glass-border);padding:8px 6px;border-radius:10px}
+#sheetCourse .flow-setting{font-size:13px}
+.course-start{display:flex;margin:0 0 14px;align-items:center;gap:12px;border-radius:14px;justify-content:flex-start;
+  background:var(--cyan);color:var(--on-accent);padding:13px 15px;text-align:left;width:100%}
+.course-start .ico:first-child{width:25px;height:25px}
+.course-start span{min-width:0;flex:1}
+.course-start b{font-size:16px;display:block}
+.course-start small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:13px;margin-top:2px;font-weight:520}
+#btnDone.finish-lesson{background:var(--cyan-dim);color:var(--ink-accent);font-weight:700}
+@media(max-width:649px),(max-height:540px) and (orientation:landscape){
+  #btnDone.finish-lesson .lbl{display:block;font-size:12px}
+  #btnDone.finish-lesson .ic{display:none}
+  #btnDone.finish-lesson{min-width:44px;padding:0 3px}
+}
+#sheetBreak{z-index:75;padding:calc(12px + var(--safe-top)) 12px calc(12px + var(--safe-bottom));
+  align-items:center;background:#060614c9;backdrop-filter:blur(9px)}
+#sheetBreak .sheet{width:min(430px,100%);max-width:none;max-height:100%;padding:0;border:1px solid #ffffff1f;overflow-x:hidden;
+  border-radius:22px;background:linear-gradient(130deg,#292440,#181829 56%);color:#fcfaff;box-shadow:0 20px 70px #0905189c}
+#sheetBreak .sheet-close{display:none}
+.break-intro,.break-info{padding:17px 19px}
+.break-intro{padding-bottom:12px}
+.break-label,.break-meta,.break-meta>span:first-child{display:flex;align-items:center;justify-content:space-between;gap:7px;
+  flex-wrap:wrap;font-size:13px;line-height:1.3;font-weight:600;color:#cec5e9}
+.break-meta>span:first-child{color:#83e8ca}
+.break-meta .ico{width:16px;height:16px}
+#sheetBreak h3{font:700 clamp(21px,6.9vw,29px)/1.14 'Pixelify Sans',monospace;letter-spacing:-.4px;margin:8px 0 0;color:#fff3cc}
+#sheetBreak.lit h3{color:#ffe08a}
+.starfield{isolation:isolate;position:relative;align-self:center;width:100%;user-select:none;touch-action:manipulation}
+.starfield canvas{width:100%;height:auto;display:block;image-rendering:pixelated}
+.starfield button{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:none;touch-action:manipulation;
+  width:21%;aspect-ratio:1;min-width:44px;min-height:44px;cursor:pointer}
+.starfield button:focus-visible{outline:2px dashed #fff9bf}
+.break-meter{height:4px;background:#423654;overflow:hidden}
+#breakFill{display:block;height:100%;transform-origin:left;background:#ffda70}
+#breakClock{color:#ffdf8b;font-variant-numeric:tabular-nums}
+#breakNext{font-size:17px;font-weight:650;line-height:1.3;margin:6px 0 16px;overflow:hidden;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.break-actions{display:flex;gap:9px}
+#sheetBreak .btn{min-height:46px;padding:9px 12px}
+#breakSkip{flex:1}
+@media(max-height:510px) and (min-width:540px){
+ #sheetBreak .sheet{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(230px,1fr);width:min(100%,830px);align-content:center}
+ #sheetBreak .starfield{grid-column:1;grid-row:1/4;align-self:center;display:grid;align-content:center;background:#141323}
+ #sheetBreak .break-intro,#sheetBreak .break-meter,#sheetBreak .break-info{grid-column:2}
+ #sheetBreak .break-intro,#sheetBreak .break-info{padding:12px}
+ #sheetBreak h3{font-size:21px}
+ #sheetBreak .break-meta,#sheetBreak .break-meta>span,#sheetBreak .break-label{font-size:12px}
+ #sheetBreak .btn{padding:8px 6px;font-size:13px}
+ #breakNext{font-size:15px;margin-bottom:10px}
+ #breakSkip .ico{display:none}
+}

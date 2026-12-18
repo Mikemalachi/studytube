@@ -27,7 +27,8 @@
           send({ev:'ready', rates:rates}); clearInterval(tm); tm = setInterval(tick, 250);
           if(pend){ pl.loadVideoById({videoId:pend.id, startSeconds:pend.start}); pend = null; }
         },
-        onStateChange:function(e){ send({ev:'state', s:e.data}); tick(); },
+        onStateChange:function(e){ var data=pl.getVideoData&&pl.getVideoData(); send({ev:'state', s:e.data, id:data&&data.video_id}); tick(); },
+        onAutoplayBlocked:function(){send({ev:'blocked'});},
         onError:function(e){ send({ev:'error', code:e.data}); }
       }});
   }

@@ -1,0 +1,186 @@
+
+#rivet-finale{container-type:inline-size;color-scheme:dark;display:block;font-family:inherit}
+#rivet-finale *{box-sizing:border-box}
+#rivet-finale [hidden]{display:none!important}
+#rivet-finale .bay{--panel:light-dark(#f8f7fd,#201f39);--text:light-dark(#23213e,#fffbf3);--sub:light-dark(#5a5876,#c2bfdc);--chip:light-dark(#ebeaf5,#34324e);--act:light-dark(#38345d,#cfbaff);--inv:light-dark(#fffaff,#211933);--line:light-dark(#dddbea,#45415c);max-width:638px;margin:auto;background:var(--panel);color:var(--text);overflow:hidden;border-radius:19px;border:1px solid var(--line);isolation:isolate;box-shadow:0 3px 14px #170b310b}
+#rivet-finale button,#rivet-finale input{font-family:inherit;color:inherit;letter-spacing:normal;margin:0}
+#rivet-finale button{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;padding:0;background:transparent;appearance:none;font-weight:650;font-size:13px;min-width:0;line-height:1.2;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background-color .15s,transform .13s}
+#rivet-finale button:active{transform:scale(.97)}
+#rivet-finale button:disabled{opacity:.38}
+#rivet-finale .stage{height:clamp(288px,79cqw,352px);position:relative;background:#171a3d;color:#fff7ed;overflow:hidden;isolation:isolate}
+#rivet-finale .sky,#rivet-finale .rw-scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+#rivet-finale .rw-scene{touch-action:pan-y}
+#rivet-finale .rw-scene.place{cursor:crosshair}
+#rivet-finale .done .rw-scene{touch-action:none;cursor:grab}
+#rivet-finale .done .rw-scene:active{cursor:grabbing}
+#rivet-finale .mark{display:flex;align-items:center;gap:7px;font:700 13px/1.2 "Pixelify Sans",monospace;letter-spacing:1.35px;color:#abf6f2;text-transform:uppercase;position:absolute;top:17px;left:16px;pointer-events:none;text-shadow:0 1px 2px #141039}
+#rivet-finale .mark:before{content:"";width:7px;height:7px;display:block;border-radius:2px;background:currentColor;box-shadow:0 0 8px currentColor}
+#rivet-finale .done .mark{color:#ffe498}
+#rivet-finale .done .mark:before{flex:0 0 7px}
+#rivet-finale .dock{padding:13px 16px 15px}
+#rivet-finale .modes{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);padding:0 10px;gap:2px}
+#rivet-finale .modes button{border-radius:0;border-bottom:3px solid transparent;min-height:48px;padding-top:3px;color:var(--sub);font-weight:590}
+#rivet-finale .modes button[aria-pressed=true]{border-color:light-dark(#6547c0,#c7abff);color:light-dark(#5839b6,#d7c7ff);font-weight:750}
+#rivet-finale .modes button svg{width:16px;height:16px}
+#rivet-finale .row{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;min-height:44px;gap:5px}
+#rivet-finale .label{font-size:13px;font-weight:620;color:var(--sub)}
+#rivet-finale .pal{display:grid;grid-template-columns:repeat(7,1fr);gap:1px}
+#rivet-finale .sw,#rivet-finale .picker{min-width:0;height:44px;position:relative;display:grid;place-items:center}
+#rivet-finale .dot{display:block;width:clamp(21px,7.5cqw,32px);height:clamp(21px,7.5cqw,32px);border-radius:32%;box-shadow:inset 0 2px 0 #fff5,inset 0 -3px 0 #1515282e,0 0 0 1px #140a441c;position:relative}
+#rivet-finale .sw[aria-pressed=true] .dot,#rivet-finale .chosen .dot{outline:2px solid var(--text);outline-offset:2px}
+#rivet-finale .picker .dot{background:conic-gradient(#ff667e,#fec64a,#7ed683,#45d8ea,#8683ff,#ea76f2,#ff667e)}
+#rivet-finale .picker input{position:absolute;inset:0;width:100%;height:100%;opacity:0;padding:0;min-height:0}
+#rivet-finale .picker:focus-within{outline:2px solid currentColor;outline-offset:2px}
+#rivet-finale .dockfoot{display:flex;align-items:center;gap:10px;margin-top:13px}
+#rivet-finale .main,#rivet-finale .edit{min-height:46px;flex:1;background:#ffc956;box-shadow:inset 0 -3px 0 #e5983c;border-radius:12px;font-size:15px;font-weight:740;color:#251933}
+#rivet-finale .edit{background:var(--chip);box-shadow:inset 0 -2px 0 #0001;color:var(--text)}
+#rivet-finale .stickers{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+#rivet-finale .sticker{position:relative;height:46px;border-radius:9px;background:var(--chip)}
+#rivet-finale .sticker[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--act);background:light-dark(#dcd6fc,#574e80)}
+#rivet-finale .sticker canvas{width:34px;height:34px;filter:drop-shadow(0 1px 1px #1b153c52)}
+#rivet-finale .title{display:flex;align-items:center;gap:7px}
+#rivet-finale .cover{position:absolute;inset:0;background:radial-gradient(ellipse,#14193a,#040413);opacity:0;pointer-events:none}
+#rivet-finale .trophy{padding:16px;display:grid;gap:9px}
+#rivet-finale .trophy .title{justify-content:space-between;flex-wrap:wrap}
+#rivet-finale .trophy .title strong{font-weight:780;letter-spacing:-.4px;font-size:19px}
+#rivet-finale .trophy .dockfoot{margin-top:2px}
+#rivet-finale .namebtn{min-height:44px;position:absolute;bottom:5px;left:13px;text-shadow:0 1px 4px #141138;font-size:16px;letter-spacing:-.2px;gap:5px;max-width:30%}
+#rivet-finale .namebtn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#rivet-finale .namebtn svg{width:13px;height:13px}
+#rivet-finale .namefield{position:absolute;left:10px;bottom:7px;color:#fff9f6;background:#161731;border:1px solid #aba1db;border-radius:8px;width:155px;padding:8px;font-size:16px}
+@container(max-width:415px){
+#rivet-finale .modes{padding:0 5px}
+#rivet-finale .modes button{gap:4px;font-size:12px}
+#rivet-finale .modes button svg{width:14px;height:14px}
+#rivet-finale .dock{padding:10px 10px 12px}
+#rivet-finale .row{grid-template-columns:49px minmax(0,1fr);gap:4px}
+#rivet-finale .label,#rivet-finale .opt{font-size:12px}
+#rivet-finale .mark{left:12px;top:13px;letter-spacing:1px}
+#rivet-finale .done .mark{max-width:89px;align-items:flex-start}
+#rivet-finale .done .mark:before{margin-top:3px}
+#rivet-finale .main,#rivet-finale .edit{font-size:14px}
+#rivet-finale .dockfoot{margin-top:10px}
+#rivet-finale .trophy{padding:13px}
+#rivet-finale .namebtn{font-size:14px;bottom:1px;left:10px}
+}
+@container(max-width:350px){
+#rivet-finale .modes button svg{display:none}
+#rivet-finale .sticker canvas{width:30px;height:30px}
+#rivet-finale .palette .row{grid-template-columns:41px minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){#rivet-finale button{transition:none}}
+#sheetWorkshop .sheet{max-height:calc(100dvh - max(10px,var(--safe-top)));width:min(100%,580px);max-width:none;padding:0 0 var(--safe-bottom);border-color:#564e72;background:#201f39;overflow:auto;overscroll-behavior:contain;color:#f6f4ff}
+#sheetWorkshop .sheet-close{right:10px;top:8px;z-index:5;background:#ffffff0b;color:white;border-radius:50%;width:40px;height:40px}
+#rivet-finale .bay{border-radius:0;border:0;--panel:#201f39;--chip:#34324e;--text:#fffbf3;--sub:#c2bfdc;--act:#cfbaff;--inv:#211933;--line:#45415c}
+#rivet-finale button{cursor:pointer;background-image:none}
+#rivet-finale button:disabled{cursor:default}
+#rivet-finale input,#rivet-finale select{background-color:#302d4b;color:#fffbf3;border-color:#514c71;border-radius:9px;width:100%;min-width:0;min-height:40px;padding:6px 9px;font-size:14px;accent-color:#bf9dff}
+#rivet-finale input[type=range]{width:100%;height:34px;min-height:34px;padding:0;margin:0}
+#rivet-finale .rw-bar{height:57px;display:flex;align-items:center;padding:0 58px 0 11px;gap:9px}
+#rivet-finale .rw-title,#rivet-finale .rw-progress{display:block;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+#rivet-finale .rw-title{font-size:14px}
+#rivet-finale .rw-bar>div{flex:1;min-width:0}
+#rivet-finale .rw-bar small,#rivet-finale small{font-size:12px;color:var(--sub);line-height:1.35}
+#rivet-finale .rw-hub{background:#393552;border-radius:10px;height:38px;width:38px}
+#rivet-finale .rw-money{color:#ffda81;font-size:13px}
+#rivet-finale .modes{grid-template-columns:repeat(6,minmax(0,1fr));padding:0 6px;gap:0}
+#rivet-finale .modes button{color:#cecae5;font-size:13px;min-height:44px}
+#rivet-finale .modes button[aria-pressed=true]{border-color:#ffca68;color:#ffe09a}
+#rivet-finale .stage{height:min(37dvh,310px);min-height:205px}
+#rivet-finale .done .stage{height:min(49dvh,415px)}
+#rivet-finale .done .namebtn{display:none}
+#rivet-finale .rw-panel{display:grid;gap:6px}
+#rivet-finale .rw-line,#rivet-finale .rw-name{display:grid;align-items:center;gap:12px;grid-template-columns:100px minmax(0,1fr);font-size:13px;font-weight:550;color:var(--sub);min-width:0}
+#rivet-finale .rw-name{grid-template-columns:54px minmax(0,1fr)}
+#rivet-finale .rw-name input,#rivet-finale .namefield{font-size:16px}
+#rivet-finale .namefield{width:min(180px,60%);background:#171831}
+#rivet-finale .rw-range{grid-template-columns:84px minmax(0,1fr) 41px}
+#rivet-finale output{color:#fbe1aa;text-align:right;font-size:13px}
+#rivet-finale .rw-arm,#rivet-finale .rw-sliders{display:grid;grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);gap:9px;min-width:0}
+#rivet-finale .rw-arm label{display:grid;grid-template-columns:1fr;gap:4px}
+#rivet-finale .rw-sliders{grid-template-columns:1fr 1fr}
+#rivet-finale .rw-sliders label{display:flex;align-items:center;gap:7px;font-size:12px;min-width:0}
+#rivet-finale .rw-actions,#rivet-finale .rw-final-actions,#rivet-finale .rw-checks{display:flex;gap:6px}
+#rivet-finale .rw-key{background:#393650;color:white;border-radius:9px;min-height:41px;font-size:13px;flex:1;padding:5px}
+#rivet-finale .rw-key svg{width:17px;height:17px}
+#rivet-finale .rw-key[aria-pressed=true]{background:#cdb7ff;color:#191831}
+#rivet-finale .rw-checks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+#rivet-finale .rw-checks button{font-size:12px}
+#rivet-finale .rw-checks button:nth-child(3){grid-column:span 2}
+#rivet-finale .rw-checks button:nth-child(4){grid-column:span 2}
+#rivet-finale .rw-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:6px}
+#rivet-finale .rw-museum{height:35px;color:#ded0ff;font-size:13px;text-align:right}
+#rivet-finale .rw-message{display:block;margin-top:6px;color:#ffdc8c}
+#rivet-finale .rw-message:empty{display:none}
+#rivet-finale .rw-studio{display:grid;grid-template-columns:1.05fr 1fr;gap:14px;align-items:center}
+#rivet-finale .rw-studio>div{display:grid;gap:6px;min-width:0}
+#rivet-finale .rw-studio label{display:flex;align-items:center;gap:6px;font-size:13px}
+#rivet-finale .rw-studio canvas{width:100%;max-width:235px;height:auto;background:repeating-conic-gradient(#3b3b58 0 25%,#282940 0 50%) 0/20px 20px;border-radius:10px;touch-action:none;cursor:crosshair}
+#rivet-finale .rw-stamp{background:#ffc956;color:#251933}
+#rivet-finale .rw-collection{color:#ffda81}
+#rivet-finale select:disabled{opacity:.42}
+#rivet-finale .rw-heading{white-space:nowrap;text-overflow:ellipsis}
+#robotHub{padding:22px 16px}
+#robotHub h3{color:#ffeca7;font:700 25px/1.05 'Pixelify Sans',monospace}
+.rw-toggle{display:flex;gap:8px}
+.rw-toggle button{flex:1;min-height:42px;background:#393650;color:#fff}
+.rw-toggle [aria-pressed=true]{background:#ffcc68;color:#241c30}
+.rw-intro{font-size:14px;color:#d3cfe3;margin:13px 0 16px;line-height:1.45}
+.rw-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rw-tile{display:flex;flex-direction:column;align-items:stretch;text-align:left;justify-content:flex-start;overflow:hidden;padding:0 0 11px;border-radius:14px;border:1px solid #ffffff15;background:#2e2d49}
+.rw-tile canvas{width:100%;height:auto;display:block}
+.rw-tile strong,.rw-tile small{display:block;margin:9px 10px 0;overflow-wrap:anywhere;color:#fff;font-size:14px}
+.rw-tile small{margin-top:3px;color:#cdc9e9;font-size:12px;line-height:1.4}
+.rw-empty{display:grid;text-align:center;gap:12px;padding:30px 12px;justify-items:center;font-size:14px;grid-column:1/-1}
+.rw-empty .ico{width:42px;height:42px;color:#ffc860}
+.rw-courses{width:100%;margin-top:14px}
+#workshopHome,.rw-entry{background:linear-gradient(110deg,#1d3a48,#273754 64%,#2e2b52);border-color:#86ffed24}
+#workshopHome{margin:12px 0 0}
+#workshopHome .ico:first-child,.rw-entry .ico:first-child{color:#85e2c9;background:#92f1d31a}
+#sheetBreak:not(.rw-reward) #rwReward,#sheetBreak.rw-reward .starfield{display:none}
+#rwReward{position:relative;display:block;width:100%;align-self:center;background:#191937;padding:0}
+#rwReward canvas{width:100%;height:auto;display:block}
+#rwReward span{position:absolute;bottom:13px;right:12px;background:#ffcd6a;color:#241c30;border-radius:10px;padding:9px 12px;font-weight:750;font-size:13px}
+@media(max-height:510px) and (min-width:540px){
+ #rwReward{grid-column:1;grid-row:1/4}
+ #sheetWorkshop .sheet{width:min(98vw,940px)}
+ #rivet-finale .bay{display:grid;grid-template-columns:42% 58%;align-items:start}
+ #rivet-finale .rw-bar{grid-column:1/-1}
+ #rivet-finale .stage,#rivet-finale .done .stage{height:calc(95dvh - 57px);position:sticky;top:0}
+ #rivet-finale .dock{padding:7px 10px}
+}
+@container(max-width:390px){
+ #rivet-finale .modes button{font-size:11.5px}
+ #rivet-finale .rw-checks{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #rivet-finale .rw-checks button:nth-child(n){grid-column:auto}
+ #rivet-finale .rw-line{gap:5px}
+ #rivet-finale .rw-actions button{font-size:12px}
+ #rivet-finale .rw-mark{font-size:11px}
+}
+#workshopHome{display:flex;min-height:82px;padding:0 12px 0 0;overflow:hidden;background:linear-gradient(120deg,#1d2d56,#392e53);font:700 22px/1.1 'Pixelify Sans',monospace;color:#f5f6ff}
+#workshopHome canvas{width:88px;align-self:stretch;object-fit:cover}
+#workshopHome small{font:520 12px/1.4 'DM Sans',sans-serif;color:#c1c7e8}
+#workshopHome .ico{width:18px;height:18px}
+@media(max-width:369px){
+ #workshopHome{font-size:19px;gap:9px}
+ #workshopHome canvas{width:74px}
+ #workshopHome small{font-size:11px}
+}
+
+#workshopHome{margin:-11px 0 12px}
+#workshopHome + #storyHome{margin-top:0}
+#sheetWorkshop{z-index:87}
+#rivet-finale .rw-sticker-tools{display:flex;gap:6px}
+#rivet-finale .rw-sticker-tools .rw-key{color:#e1d7ff;font-size:12px;min-height:38px}
+#rivet-finale .rw-tip{margin-top:1px}
+#rivet-finale .rw-actions .rw-key{font-size:12px}
+#rivet-finale .rw-mark{pointer-events:none}
+#rivet-finale .done .mark{font-size:11px}
+#rivet-finale .rw-preview{padding:8px}
+#rivet-finale .rw-key:focus-visible,#rivet-finale button:focus-visible{outline:2px solid #ffd27a;outline-offset:2px}
+@media(max-height:660px) and (orientation:portrait){
+ #rivet-finale .stage{height:34dvh;min-height:184px}
+ #rivet-finale .done .stage{height:42dvh}
+ #rivet-finale .rw-bar{height:52px}
+ #rivet-finale .dock{padding-top:8px}
+}

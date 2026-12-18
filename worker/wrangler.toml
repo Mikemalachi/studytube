@@ -1,0 +1,18 @@
+name = "studytube-relay"
+main = "relay.js"
+compatibility_date = "2025-04-01"
+
+[vars]
+# Change the Pages origin if you use your own domain. A path is never part of an origin.
+ALLOWED_ORIGINS = "https://mikemalachi.github.io,https://localhost,http://localhost:5173,http://127.0.0.1:5173"
+
+# Set to "true" to allow opaque browser origins to read public YouTube feeds.
+ALLOW_LOCAL_FEEDS = "false"
+
+[[durable_objects.bindings]]
+name = "LIBRARIES"
+class_name = "Library"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Library"]

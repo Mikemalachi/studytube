@@ -1,13 +1,14 @@
 {
   "name": "studytube",
-  "version": "1.0.0",
+  "version": "1.4.0",
   "private": true,
   "description": "StudyTube — YouTube learning companion (web, PWA, Android APK)",
   "scripts": {
     "serve": "npx --yes serve www -l 5173",
-    "android:add": "cap add android",
-    "android:sync": "cap sync android",
-    "android:open": "cap open android"
+    "android:add": "cap add android && python3 tools/prepare_android.py",
+    "android:sync": "cap sync android && python3 tools/prepare_android.py",
+    "android:open": "cap open android",
+    "test:relay": "node --test tests/relay.test.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^7.0.0",
