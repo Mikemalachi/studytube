@@ -1,3 +1,2 @@
-# StudyTube Workshop 1.5.0
-
-Upload index.html and .nojekyll to your repository root. In Settings > Pages, deploy from your branch and root folder. Back up existing study data before updating. This package contains the standalone HTML release; it does not include any separately hosted relay or service worker.
+# StudyTube Workshop 1.6.0
+Replace index.html in your existing GitHub Pages repository. Keep existing service worker and other files. Notes use lightweight Markdown-style formatting.
